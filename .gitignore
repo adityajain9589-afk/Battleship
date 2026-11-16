@@ -1,5 +1,6 @@
 # Build output
 build/
+build-*/
 
 # CMake cache
 CMakeFiles/
@@ -8,3 +9,10 @@ cmake_install.cmake
 Makefile
 *.ninja
 .ninja_*
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.log
